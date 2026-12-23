@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A STAT 371 project on the vehicle characteristics associated with automobile prices.">
+  <title>Explaining automobile prices with regression | Catherine Chen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&display=swap">
+  <style>
+    :root {
+      --ink: #0c2940;
+      --muted: #52616c;
+      --line: #d6dfe4;
+      --accent: #14654e;
+      --pale: #f2f6f8;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: #fff; font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid #21a983; outline-offset: 5px; }
+    .skip { position: absolute; inset: 12px auto auto 12px; padding: 10px 14px; background: #fff; transform: translateY(-150%); }
+    .skip:focus { transform: none; }
+    header, footer { max-width: 1260px; margin: auto; padding-inline: clamp(22px, 4vw, 42px); }
+    header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px; padding-block: 21px; border-bottom: 1px solid var(--line); }
+    .wordmark { font-family: "Cormorant Garamond", Georgia, serif; font-size: 44px; font-style: italic; font-weight: 600; letter-spacing: .2px; line-height: 1.2; white-space: nowrap; text-decoration: none; }
+    @media (max-width: 680px) { .wordmark { font-size: 38px; } }
+    nav a { font-size: 14px; text-decoration: none; }
+    nav a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
+    main { max-width: 1060px; margin: auto; padding: clamp(30px, 5vw, 48px) clamp(22px, 4vw, 42px) 56px; }
+    .course { margin: 0 0 12px; color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: .12em; }
+    h1 { margin: 0 0 28px; font: normal 46px/1.12 Georgia, serif; letter-spacing: -1px; }
+    @media (max-width: 680px) { h1 { font-size: 36px; } }
+    .summary { max-width: 72ch; margin: 0 0 28px; color: var(--muted); }
+    .report-preview { display: block; width: 100%; height: min(900px, 82vh); min-height: 400px; border: 1px solid var(--line); background: var(--pale); }
+    .preview-fallback { padding: 16px 24px; color: var(--muted); }
+    .report-actions { margin-top: 26px; }
+    .download-button { display: inline-flex; align-items: center; gap: 24px; padding: 13px 21px; border-radius: 3px; background: var(--ink); color: #fff; font-size: 15px; font-weight: 600; text-decoration: none; }
+    .download-button:hover { background: var(--accent); }
+    .report-help { margin: 20px 0 0; color: var(--muted); font-size: 14px; }
+    .report-help a { color: var(--accent); text-underline-offset: 3px; }
+    footer { padding-block: 18px 25px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="wordmark" href="index.html">Catherine Chen</a>
+    <nav aria-label="Main navigation"><a href="index.html#stat371-project">← Back to projects</a></nav>
+  </header>
+  <main id="main">
+    <p class="course">STAT 371 · UNIVERSITY OF WATERLOO · APRIL 2026</p>
+    <h1>Explaining automobile prices with regression</h1>
+    <p class="summary">Our team used R to analyse 199 vehicles from the UCI Automobile dataset and identify which characteristics were associated with price. We compared multiple regression models and checked residuals and influential observations. The final model used eight predictors, including curb weight, horsepower and body style, and achieved an adjusted R² of 0.907 on the analysed sample.</p>
+    <section aria-label="Full report">
+      <object class="report-preview" data="assets/reports/STAT-371-Group-Project.pdf" type="application/pdf" aria-label="STAT 371 group report PDF">
+        <p class="preview-fallback">Use the link below to open the full report.</p>
+      </object>
+      <div class="report-actions">
+        <a class="download-button" href="assets/reports/STAT-371-Group-Project.pdf" download>Download report <span aria-hidden="true">↓</span></a>
+        <p class="report-help">Preview not showing? <a href="assets/reports/STAT-371-Group-Project.pdf" target="_blank" rel="noopener noreferrer">Open the PDF directly <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 Catherine Chen</footer>
+</body>
+</html>
